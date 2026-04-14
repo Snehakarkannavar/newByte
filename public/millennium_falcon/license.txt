@@ -1,0 +1,11 @@
+Model Information:
+* title:	Grand Hotel Building
+* source:	https://sketchfab.com/3d-models/grand-hotel-building-c5c789f849664cd786d51598f4e09b0e
+* author:	Trueno (https://sketchfab.com/_trueno)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Grand Hotel Building" (https://sketchfab.com/3d-models/grand-hotel-building-c5c789f849664cd786d51598f4e09b0e) by Trueno (https://sketchfab.com/_trueno) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

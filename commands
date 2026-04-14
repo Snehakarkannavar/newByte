@@ -1,0 +1,8 @@
+your OPC UA endpoint:
+
+opc.tcp://127.0.0.1:4840/UA/IOTSim
+
+PS C:\Users\user\Documents\IOT SIMULATOR\iot-simulator-svc>
+$env:PORT=3005; $env:DISABLE_PROTOCOLS="false"; $env:HOST="127.0.0.1"; $env:PROTOCOL="http"; node server.js
+
+//when i run run run start , it starts my development server which bascially loads all the data from @data and i can also perform operations on the data in backend  which workds, but when i run the production server -- iot-simulator-exe then none of the backend data is getting fetched and shown@release it goes through the release folder so here there is no data that is being fetched- no backend basically-- so make sure when i run the developemnt and the production make sure that the same port is opened with proper backend connected with data sections

@@ -1,0 +1,15 @@
+{
+  "watch": [
+    "src/**/*",
+    "server.js"
+  ],
+  "ignore": [
+    "data/**/*",
+    "public/**/*",
+    "release/**/*",
+    "node_modules/**/*",
+    "*.log"
+  ],
+  "ext": "js,json",
+  "delay": "1000"
+}
